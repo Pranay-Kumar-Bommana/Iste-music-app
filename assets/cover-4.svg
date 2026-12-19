@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <linearGradient id="sky4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF5F7"/>
+      <stop offset="100%" stop-color="#D4E4EA"/>
+    </linearGradient>
+    <linearGradient id="wall4" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#27929B"/>
+      <stop offset="52%" stop-color="#137079"/>
+      <stop offset="100%" stop-color="#0B4F5A"/>
+    </linearGradient>
+    <linearGradient id="bay4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DCECF0"/>
+      <stop offset="58%" stop-color="#9AC9D1"/>
+      <stop offset="100%" stop-color="#4A98A3"/>
+    </linearGradient>
+    <linearGradient id="archShadow4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07313A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#1D7D87" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="floor4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8DCE2"/>
+      <stop offset="100%" stop-color="#AFC9D1"/>
+    </linearGradient>
+    <filter id="soft4" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="grain4">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.044"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#sky4)"/>
+  <polygon points="0,680 900,580 900,900 0,900" fill="url(#floor4)"/>
+
+  <!-- Coastal deep-teal architectural arch -->
+  <path d="M160,900 L160,160 L740,160 L740,900 L590,900 L590,480 A140,140 0 0,0 310,480 L310,900 Z" fill="url(#wall4)"/>
+
+  <!-- Inner sunlit sea view framed by the arch -->
+  <path d="M310,900 L310,480 A140,140 0 0,1 590,480 L590,900 Z" fill="url(#bay4)"/>
+  <line x1="310" y1="628" x2="590" y2="628" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M310,900 L310,480 A140,140 0 0,1 520,360 L520,900 Z" fill="url(#archShadow4)"/>
+
+  <!-- Sea-light edge highlights -->
+  <path d="M160,160 L740,160" stroke="#9EE0E6" stroke-width="3.5" opacity="0.65"/>
+  <path d="M310,480 A140,140 0 0,1 590,480" fill="none" stroke="#BCEAF0" stroke-width="2.5" opacity="0.52"/>
+
+  <polygon points="0,0 440,0 900,520 900,720 0,160" fill="#FFFFFF" opacity="0.14" filter="url(#soft4)"/>
+  <polygon points="160,790 590,695 900,770 900,900 160,900" fill="#0B3B46" opacity="0.14" filter="url(#soft4)"/>
+  <rect width="900" height="900" filter="url(#grain4)"/>
+</svg>

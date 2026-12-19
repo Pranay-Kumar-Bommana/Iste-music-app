@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="tfiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDF4FF"/>
+      <stop offset="48%" stop-color="#B6E6FF"/>
+      <stop offset="100%" stop-color="#8FD2F7"/>
+    </linearGradient>
+    <radialGradient id="tfiGlow" cx="30%" cy="24%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#6DD0FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#148BCC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tfiDisc" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#1B3C54"/>
+      <stop offset="48%" stop-color="#0F6B9E"/>
+      <stop offset="100%" stop-color="#19A3DF"/>
+    </linearGradient>
+    <linearGradient id="tfiSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tfiShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#0D4F76" flood-opacity="0.28"/>
+    </filter>
+    <filter id="tfiGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.035"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#tfiBg)"/>
+  <circle cx="240" cy="190" r="460" fill="url(#tfiGlow)"/>
+
+  <!-- Subtle concentric acoustic waves -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.52">
+    <circle cx="400" cy="400" r="320" stroke-width="1.5"/>
+    <circle cx="400" cy="400" r="356" stroke-width="1" stroke-opacity="0.32"/>
+  </g>
+
+  <!-- Sleek Vinyl / Studio Glass Disc -->
+  <g filter="url(#tfiShadow)">
+    <circle cx="400" cy="400" r="256" fill="url(#tfiDisc)"/>
+    <circle cx="400" cy="400" r="254" fill="url(#tfiSheen)"/>
+    <!-- Subtle grooves -->
+    <circle cx="400" cy="400" r="228" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+    <circle cx="400" cy="400" r="198" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.2"/>
+    <circle cx="400" cy="400" r="168" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <circle cx="400" cy="400" r="138" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.2"/>
+  </g>
+
+  <!-- Crisp center glass label -->
+  <circle cx="400" cy="400" r="108" fill="#FFFFFF" fill-opacity="0.94" stroke="#E0F4FF" stroke-width="4"/>
+  <circle cx="400" cy="400" r="96" fill="none" stroke="#148BCC" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Minimal soundwave icon -->
+  <g fill="#148BCC">
+    <rect x="368" y="370" width="6" height="22" rx="3" opacity="0.55"/>
+    <rect x="380" y="358" width="6" height="44" rx="3" opacity="0.8"/>
+    <rect x="392" y="350" width="6" height="58" rx="3"/>
+    <rect x="404" y="356" width="6" height="46" rx="3" opacity="0.85"/>
+    <rect x="416" y="366" width="6" height="28" rx="3" opacity="0.65"/>
+    <rect x="428" y="374" width="6" height="16" rx="3" opacity="0.45"/>
+  </g>
+
+  <!-- Center Title -->
+  <text x="400" y="432" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#133147" letter-spacing="0.06em">SPIRIT</text>
+  <text x="400" y="454" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#148BCC" letter-spacing="0.16em">TFI TOP 10</text>
+
+  <!-- Subtle top & bottom edition captions -->
+  <rect x="286" y="54" width="228" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="400" y="77" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#148BCC" letter-spacing="0.12em">TELUGU HITS</text>
+
+  <text x="400" y="732" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#14587F" letter-spacing="0.14em">PRABHAS · ALLU ARJUN</text>
+
+  <rect width="800" height="800" filter="url(#tfiGrain)"/>
+</svg>

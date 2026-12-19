@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F7F9"/>
+      <stop offset="56%" stop-color="#E1ECEF"/>
+      <stop offset="100%" stop-color="#CEDEE3"/>
+    </linearGradient>
+    <radialGradient id="aquaGlow5" cx="76%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#B9E6EA" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#89CBD2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#89CBD2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyl5a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#DFECEF" stop-opacity="0.74"/>
+      <stop offset="85%" stop-color="#BFD4DA" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#F0F6F8" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="cyl5b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#E4F2F4" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#B7CFD6" stop-opacity="0.76"/>
+    </linearGradient>
+    <radialGradient id="sphere5" cx="34%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="32%" stop-color="#D4E4E8"/>
+      <stop offset="72%" stop-color="#8BAAB3"/>
+      <stop offset="100%" stop-color="#4A6D78"/>
+    </radialGradient>
+    <filter id="ao5" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="grain5">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#bg5)"/>
+  <circle cx="690" cy="190" r="460" fill="url(#aquaGlow5)"/>
+
+  <ellipse cx="430" cy="705" rx="250" ry="38" fill="#0B2530" opacity="0.14" filter="url(#ao5)"/>
+  <ellipse cx="595" cy="722" rx="108" ry="20" fill="#0B2530" opacity="0.16" filter="url(#ao5)"/>
+
+  <!-- Frosted sea-glass cylinders -->
+  <rect x="260" y="210" width="180" height="480" rx="90" fill="url(#cyl5a)"/>
+  <ellipse cx="350" cy="240" rx="90" ry="28" fill="#FFFFFF" opacity="0.8"/>
+
+  <rect x="380" y="310" width="150" height="380" rx="75" fill="url(#cyl5b)" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1.5"/>
+  <ellipse cx="455" cy="336" rx="75" ry="22" fill="#FFFFFF" opacity="0.64"/>
+
+  <!-- Brushed pearl-slate sphere with aqua rim glow -->
+  <circle cx="590" cy="604" r="108" fill="url(#sphere5)"/>
+  <circle cx="590" cy="604" r="107" fill="none" stroke="#C6F0F4" stroke-width="3" opacity="0.58"/>
+
+  <line x1="0" y1="690" x2="900" y2="690" stroke="#0B2530" stroke-opacity="0.06" stroke-width="1.5"/>
+  <rect width="900" height="900" filter="url(#grain5)"/>
+</svg>

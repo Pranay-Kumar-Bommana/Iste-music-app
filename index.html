@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spirit Music — Top 10 Telugu TFI Songs</title>
+  <!-- Google Fonts (clean fallback offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons CSS (Zero JavaScript) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Pure CSS State Machine: Top 10 Tracks + Filter + Play/Pause + Mute (Zero JS) -->
+    <input type="radio" name="track" id="t1" class="state" checked>
+    <input type="radio" name="track" id="t2" class="state">
+    <input type="radio" name="track" id="t3" class="state">
+    <input type="radio" name="track" id="t4" class="state">
+    <input type="radio" name="track" id="t5" class="state">
+    <input type="radio" name="track" id="t6" class="state">
+    <input type="radio" name="track" id="t7" class="state">
+    <input type="radio" name="track" id="t8" class="state">
+    <input type="radio" name="track" id="t9" class="state">
+    <input type="radio" name="track" id="t10" class="state">
+
+    <input type="radio" name="filter" id="f-all" class="state" checked>
+    <input type="radio" name="filter" id="f-prabhas" class="state">
+    <input type="radio" name="filter" id="f-allu" class="state">
+
+    <input type="radio" name="playstate" id="is-play" class="state" checked>
+    <input type="radio" name="playstate" id="is-pause" class="state">
+    <input type="checkbox" id="is-muted" class="state">
+
+    <!-- Soft Floating Sky Orbs Behind Glass -->
+    <div class="bg-orbs" aria-hidden="true">
+      <span class="orb orb-1"></span>
+      <span class="orb orb-2"></span>
+      <span class="orb orb-3"></span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="glass header">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="bi bi-soundwave"></i></span>
+        <span>Spirit <strong>Music</strong></span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#playlist">Top 10</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <div class="header-badge">
+        <span class="live-dot"></span>
+        <span>TFI Hits</span>
+      </div>
+    </header>
+
+    <!-- MAIN SECTION: PLAYER + TOP 10 PLAYLIST -->
+    <main id="home" class="container">
+      <!-- MUSIC PLAYER -->
+      <section class="player glass" aria-label="Now Playing">
+        <div class="player-top">
+          <span class="eyebrow">
+            <span class="eq" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="status-playing">Now Playing</span>
+            <span class="status-paused">Paused</span>
+          </span>
+          <span class="track-counter">
+            <span class="show-1">01 / 10</span>
+            <span class="show-2">02 / 10</span>
+            <span class="show-3">03 / 10</span>
+            <span class="show-4">04 / 10</span>
+            <span class="show-5">05 / 10</span>
+            <span class="show-6">06 / 10</span>
+            <span class="show-7">07 / 10</span>
+            <span class="show-8">08 / 10</span>
+            <span class="show-9">09 / 10</span>
+            <span class="show-10">10 / 10</span>
+          </span>
+        </div>
+
+        <!-- Same Unified Signature Photo / Cover -->
+        <div class="album-wrap">
+          <img src="assets/tfi-cover.svg" alt="Spirit Music Telugu TFI Top 10 cover featuring Prabhas and Allu Arjun hits" class="album">
+        </div>
+
+        <!-- Active Hero Tag -->
+        <div class="hero-tag-wrap">
+          <span class="hero-pill show-1"><i class="bi bi-star-fill"></i> Prabhas · Baahubali 2</span>
+          <span class="hero-pill show-2"><i class="bi bi-star-fill"></i> Prabhas · Baahubali 1</span>
+          <span class="hero-pill show-3"><i class="bi bi-star-fill"></i> Prabhas · Kalki 2898 AD</span>
+          <span class="hero-pill show-4"><i class="bi bi-star-fill"></i> Prabhas · Salaar</span>
+          <span class="hero-pill show-5"><i class="bi bi-star-fill"></i> Prabhas · Radhe Shyam</span>
+          <span class="hero-pill show-6"><i class="bi bi-fire"></i> Allu Arjun · Ala Vaikunthapurramuloo</span>
+          <span class="hero-pill show-7"><i class="bi bi-fire"></i> Allu Arjun · Ala Vaikunthapurramuloo</span>
+          <span class="hero-pill show-8"><i class="bi bi-fire"></i> Allu Arjun · Ala Vaikunthapurramuloo</span>
+          <span class="hero-pill show-9"><i class="bi bi-fire"></i> Allu Arjun · Pushpa: The Rise</span>
+          <span class="hero-pill show-10"><i class="bi bi-fire"></i> Allu Arjun · Pushpa 2: The Rule</span>
+        </div>
+
+        <!-- Song Title & Artist -->
+        <div class="track-meta">
+          <h1 class="song-title">
+            <span class="show-1">Saahore Baahubali</span>
+            <span class="show-2">Dheevara</span>
+            <span class="show-3">Bhairava Anthem</span>
+            <span class="show-4">Sooreede</span>
+            <span class="show-5">Ee Raathale</span>
+            <span class="show-6">Butta Bomma</span>
+            <span class="show-7">Samajavaragamana</span>
+            <span class="show-8">Ramuloo Ramulaa</span>
+            <span class="show-9">Srivalli</span>
+            <span class="show-10">Pushpa Pushpa</span>
+          </h1>
+          <p class="artist">
+            <span class="show-1">M. M. Keeravani · Daler Mehndi</span>
+            <span class="show-2">Ramya Behara · Deepu</span>
+            <span class="show-3">Diljit Dosanjh · Santhosh Narayanan</span>
+            <span class="show-4">Harini Ivaturi · Ravi Basrur</span>
+            <span class="show-5">Yuvan Shankar Raja · Justin Prabhakaran</span>
+            <span class="show-6">Armaan Malik · Thaman S</span>
+            <span class="show-7">Sid Sriram · Thaman S</span>
+            <span class="show-8">Anurag Kulkarni · Thaman S</span>
+            <span class="show-9">Sid Sriram · Devi Sri Prasad</span>
+            <span class="show-10">Nakash Aziz · Devi Sri Prasad</span>
+          </p>
+        </div>
+
+        <!-- Progress Bar with Current & Total Duration -->
+        <div class="progress-wrap">
+          <div class="progress" role="progressbar" aria-label="Track progress">
+            <div class="progress-fill"></div>
+            <span class="progress-thumb" aria-hidden="true"></span>
+          </div>
+          <div class="time">
+            <span>
+              <span class="show-1">1:42</span>
+              <span class="show-2">2:18</span>
+              <span class="show-3">1:34</span>
+              <span class="show-4">2:06</span>
+              <span class="show-5">1:15</span>
+              <span class="show-6">1:48</span>
+              <span class="show-7">2:02</span>
+              <span class="show-8">1:54</span>
+              <span class="show-9">1:29</span>
+              <span class="show-10">2:11</span>
+            </span>
+            <span>
+              <span class="show-1">3:22</span>
+              <span class="show-2">5:43</span>
+              <span class="show-3">3:47</span>
+              <span class="show-4">3:56</span>
+              <span class="show-5">3:51</span>
+              <span class="show-6">3:18</span>
+              <span class="show-7">3:39</span>
+              <span class="show-8">4:05</span>
+              <span class="show-9">3:41</span>
+              <span class="show-10">4:16</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Controls: Previous | Play | Pause | Next -->
+        <div class="controls" role="group" aria-label="Playback controls">
+          <div class="nav-stack">
+            <label for="t10" class="ctrl-btn show-1" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t1" class="ctrl-btn show-2" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t2" class="ctrl-btn show-3" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t3" class="ctrl-btn show-4" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t4" class="ctrl-btn show-5" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t5" class="ctrl-btn show-6" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t6" class="ctrl-btn show-7" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t7" class="ctrl-btn show-8" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t8" class="ctrl-btn show-9" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+            <label for="t9" class="ctrl-btn show-10" title="Previous" aria-label="Previous"><i class="bi bi-skip-start-fill"></i></label>
+          </div>
+
+          <div class="play-pause-pill">
+            <label for="is-play" class="ctrl-btn btn-play" title="Play" aria-label="Play"><i class="bi bi-play-fill"></i></label>
+            <label for="is-pause" class="ctrl-btn btn-pause" title="Pause" aria-label="Pause"><i class="bi bi-pause-fill"></i></label>
+          </div>
+
+          <div class="nav-stack">
+            <label for="t2" class="ctrl-btn show-1" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t3" class="ctrl-btn show-2" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t4" class="ctrl-btn show-3" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t5" class="ctrl-btn show-4" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t6" class="ctrl-btn show-5" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t7" class="ctrl-btn show-6" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t8" class="ctrl-btn show-7" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t9" class="ctrl-btn show-8" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t10" class="ctrl-btn show-9" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+            <label for="t1" class="ctrl-btn show-10" title="Next" aria-label="Next"><i class="bi bi-skip-end-fill"></i></label>
+          </div>
+        </div>
+
+        <!-- Volume Control -->
+        <div class="volume">
+          <label for="is-muted" class="vol-btn" title="Mute / Unmute" aria-label="Toggle mute">
+            <i class="bi bi-volume-up-fill vol-on"></i>
+            <i class="bi bi-volume-mute-fill vol-off"></i>
+          </label>
+          <input type="range" min="0" max="100" value="76" aria-label="Volume control">
+          <span class="vol-label">
+            <span class="vol-on">76%</span>
+            <span class="vol-off">Muted</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- TOP 10 PLAYLIST CARD (With Pure CSS Star Filter) -->
+      <section id="playlist" class="playlist glass" aria-label="Top 10 Telugu TFI Playlist">
+        <div class="playlist-head">
+          <h2><i class="bi bi-music-note-list"></i> Top 10 Telugu</h2>
+          <span class="playlist-count">10 songs · TFI</span>
+        </div>
+
+        <!-- Pure CSS Filter Pills -->
+        <div class="filter-bar" role="group" aria-label="Filter by actor">
+          <label for="f-all" class="filter-chip chip-all">All (10)</label>
+          <label for="f-prabhas" class="filter-chip chip-prabhas">Prabhas (5)</label>
+          <label for="f-allu" class="filter-chip chip-allu">Allu Arjun (5)</label>
+        </div>
+
+        <div class="song-list">
+          <!-- Prabhas Top 5 -->
+          <label for="t1" class="song song-1 is-prabhas">
+            <span class="song-num">01</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Saahore Baahubali</p>
+              <small>Prabhas · Baahubali 2</small>
+            </div>
+            <span class="song-time">3:22</span>
+          </label>
+
+          <label for="t2" class="song song-2 is-prabhas">
+            <span class="song-num">02</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Dheevara</p>
+              <small>Prabhas · Baahubali 1</small>
+            </div>
+            <span class="song-time">5:43</span>
+          </label>
+
+          <label for="t3" class="song song-3 is-prabhas">
+            <span class="song-num">03</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Bhairava Anthem</p>
+              <small>Prabhas · Kalki 2898 AD</small>
+            </div>
+            <span class="song-time">3:47</span>
+          </label>
+
+          <label for="t4" class="song song-4 is-prabhas">
+            <span class="song-num">04</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Sooreede</p>
+              <small>Prabhas · Salaar</small>
+            </div>
+            <span class="song-time">3:56</span>
+          </label>
+
+          <label for="t5" class="song song-5 is-prabhas">
+            <span class="song-num">05</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Ee Raathale</p>
+              <small>Prabhas · Radhe Shyam</small>
+            </div>
+            <span class="song-time">3:51</span>
+          </label>
+
+          <!-- Allu Arjun Top 5 -->
+          <label for="t6" class="song song-6 is-allu">
+            <span class="song-num">06</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Butta Bomma</p>
+              <small>Allu Arjun · Ala Vaikunthapurramuloo</small>
+            </div>
+            <span class="song-time">3:18</span>
+          </label>
+
+          <label for="t7" class="song song-7 is-allu">
+            <span class="song-num">07</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Samajavaragamana</p>
+              <small>Allu Arjun · Ala Vaikunthapurramuloo</small>
+            </div>
+            <span class="song-time">3:39</span>
+          </label>
+
+          <label for="t8" class="song song-8 is-allu">
+            <span class="song-num">08</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Ramuloo Ramulaa</p>
+              <small>Allu Arjun · Ala Vaikunthapurramuloo</small>
+            </div>
+            <span class="song-time">4:05</span>
+          </label>
+
+          <label for="t9" class="song song-9 is-allu">
+            <span class="song-num">09</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Srivalli</p>
+              <small>Allu Arjun · Pushpa: The Rise</small>
+            </div>
+            <span class="song-time">3:41</span>
+          </label>
+
+          <label for="t10" class="song song-10 is-allu">
+            <span class="song-num">10</span>
+            <img src="assets/tfi-cover.svg" alt="" class="song-thumb">
+            <div class="song-info">
+              <p>Pushpa Pushpa</p>
+              <small>Allu Arjun · Pushpa 2: The Rule</small>
+            </div>
+            <span class="song-time">4:16</span>
+          </label>
+        </div>
+      </section>
+    </main>
+
+    <!-- CUSTOMER SUPPORT -->
+    <section id="support" class="support glass" aria-labelledby="support-title">
+      <div class="support-visual">
+        <img src="assets/support.svg" alt="Spirit Music customer support illustration with headphones and email">
+        <div class="support-email-card">
+          <i class="bi bi-envelope-fill"></i>
+          <div>
+            <small>Direct Support Email</small>
+            <a href="mailto:support@spiritmusic.com">support@spiritmusic.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="support-form-wrap">
+        <h2 id="support-title">Contact Support</h2>
+        <p>Want another TFI hit added or facing an issue? Send us a simple message — we're here to help.</p>
+
+        <form action="mailto:support@spiritmusic.com" method="post" enctype="text/plain">
+          <input type="email" name="email" placeholder="Enter your email address" required>
+          <input type="text" name="subject" placeholder="Enter subject" required>
+          <textarea name="message" placeholder="Write your message..." required></textarea>
+          <button type="submit">
+            <span>Send Message</span>
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2026 <strong>Spirit Music</strong> · Top 10 Telugu TFI · Pure HTML &amp; CSS</p>
+      <p class="footer-mail">
+        <i class="bi bi-envelope"></i>
+        Customer Support: <a href="mailto:support@spiritmusic.com">support@spiritmusic.com</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

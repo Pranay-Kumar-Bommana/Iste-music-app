@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <linearGradient id="cove2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EEF5F7"/>
+      <stop offset="56%" stop-color="#D7E6EB"/>
+      <stop offset="100%" stop-color="#B9D0D7"/>
+    </linearGradient>
+    <radialGradient id="beacon2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="32%" stop-color="#A8DCE0" stop-opacity="0.82"/>
+      <stop offset="68%" stop-color="#1E8C96" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0E7C86" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core2" cx="44%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#F7FCFD"/>
+      <stop offset="52%" stop-color="#7AC2C8"/>
+      <stop offset="100%" stop-color="#136F78"/>
+    </radialGradient>
+    <filter id="blur2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+    <filter id="shadow2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="grain2">
+      <feTurbulence type="fractalNoise" baseFrequency="0.88" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.045"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#cove2)"/>
+  <circle cx="560" cy="360" r="395" fill="url(#beacon2)" filter="url(#blur2)"/>
+
+  <!-- Coastal lantern orb -->
+  <ellipse cx="560" cy="365" rx="168" ry="188" fill="url(#core2)" opacity="0.86"/>
+  <ellipse cx="560" cy="365" rx="168" ry="188" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Translucent architectural grid -->
+  <g stroke="#4E7380" stroke-opacity="0.22" stroke-width="1.8">
+    <line x1="225" y1="0" x2="225" y2="900"/>
+    <line x1="450" y1="0" x2="450" y2="900"/>
+    <line x1="675" y1="0" x2="675" y2="900"/>
+    <line x1="0" y1="225" x2="900" y2="225"/>
+    <line x1="0" y1="450" x2="900" y2="450"/>
+    <line x1="0" y1="675" x2="900" y2="675"/>
+  </g>
+
+  <!-- Soft drifting sea-grass shadows -->
+  <g filter="url(#shadow2)" opacity="0.34">
+    <path d="M-30,780 Q210,560 400,200" stroke="#184350" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M120,920 Q330,640 500,340" stroke="#255462" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="265" cy="430" rx="110" ry="14" transform="rotate(-34 265 430)" fill="#1A4552"/>
+    <ellipse cx="360" cy="325" rx="95" ry="12" transform="rotate(-22 360 325)" fill="#265564"/>
+    <ellipse cx="195" cy="545" rx="102" ry="14" transform="rotate(-46 195 545)" fill="#1A4552"/>
+  </g>
+
+  <rect width="900" height="900" fill="#F2F8FA" opacity="0.14"/>
+  <rect width="900" height="900" filter="url(#grain2)"/>
+</svg>

@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sky Music Player</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #eaf8ff, #d5efff, #f5fbff);
+            color: #18354d;
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        /* HEADER */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        header h2 {
+            color: #168dcc;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: #41647c;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #168dcc;
+        }
+
+        /* GLASS EFFECT */
+
+        .glass {
+            background: rgba(255, 255, 255, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(48, 130, 170, 0.12);
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            gap: 30px;
+        }
+
+        /* MUSIC PLAYER */
+
+        .player {
+            width: 55%;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .album {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(42, 153, 210, 0.2);
+        }
+
+        .player h2 {
+            font-size: 25px;
+            margin-bottom: 8px;
+            color: #193c55;
+        }
+
+        .artist {
+            color: #168dcc;
+            margin-bottom: 25px;
+        }
+
+        /* PROGRESS BAR */
+
+        .progress {
+            width: 100%;
+            height: 6px;
+            background: #c9e4f2;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .progress-fill {
+            width: 45%;
+            height: 6px;
+            background: #36b7f2;
+            border-radius: 10px;
+        }
+
+        .time {
+            display: flex;
+            justify-content: space-between;
+            color: #69879c;
+            font-size: 12px;
+        }
+
+        /* MUSIC CONTROLS */
+
+        .controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        .controls button {
+            background: transparent;
+            color: #41647c;
+            border: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        .controls .play {
+            background: #36b7f2;
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(54, 183, 242, 0.3);
+        }
+
+        .controls button:hover {
+            color: #168dcc;
+        }
+
+        .controls .play:hover {
+            color: white;
+            background: #168dcc;
+        }
+
+        /* VOLUME */
+
+        .volume {
+            margin-top: 20px;
+            color: #41647c;
+        }
+
+        input[type="range"] {
+            accent-color: #36b7f2;
+            width: 120px;
+            vertical-align: middle;
+        }
+
+        /* PLAYLIST */
+
+        .playlist {
+            width: 45%;
+            padding: 30px;
+        }
+
+        .playlist h2 {
+            color: #168dcc;
+            margin-bottom: 25px;
+        }
+
+        .song {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            background: rgba(255, 255, 255, 0.65);
+            border: 1px solid #e2f3fc;
+            transition: 0.3s;
+        }
+
+        .song:hover {
+            background: #e0f5ff;
+            transform: translateY(-3px);
+        }
+
+        .song p {
+            font-size: 14px;
+            color: #193c55;
+        }
+
+        .song small {
+            color: #7894a7;
+        }
+
+        .song span {
+            color: #168dcc;
+        }
+
+        /* CUSTOMER SUPPORT */
+
+        .support {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .support h2 {
+            color: #168dcc;
+            margin-bottom: 10px;
+        }
+
+        .support p {
+            color: #69879c;
+            margin-bottom: 25px;
+        }
+
+        .support input,
+        .support textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 15px;
+            border: 1px solid #d5eaf5;
+            border-radius: 10px;
+            outline: none;
+            background: rgba(255,255,255,0.8);
+            font-size: 14px;
+        }
+
+        .support input:focus,
+        .support textarea:focus {
+            border-color: #36b7f2;
+        }
+
+        .support textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .support button {
+            background: #36b7f2;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .support button:hover {
+            background: #168dcc;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #7894a7;
+            font-size: 13px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 700px) {
+
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .player,
+            .playlist {
+                width: 100%;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .album {
+                width: 200px;
+                height: 200px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h2>♪ Sky Music</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Explore</a>
+            <a href="#">Library</a>
+            <a href="#support">Support</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN SECTION -->
+
+    <div class="container">
+
+        <!-- MUSIC PLAYER -->
+
+        <div class="player glass">
+
+            <img class="album"
+            src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500"
+            alt="Album Cover">
+
+            <h2>Midnight Dreams</h2>
+
+            <p class="artist">Alex Morgan</p>
+
+
+            <!-- PROGRESS BAR -->
+
+            <div class="progress">
+
+                <div class="progress-fill"></div>
+
+            </div>
+
+            <div class="time">
+
+                <span>1:42</span>
+                <span>3:50</span>
+
+            </div>
+
+
+            <!-- CONTROLS -->
+
+            <div class="controls">
+
+                <button title="Previous">⏮</button>
+
+                <button class="play" title="Play">▶</button>
+
+                <button title="Pause">⏸</button>
+
+                <button title="Next">⏭</button>
+
+            </div>
+
+
+            <!-- VOLUME -->
+
+            <div class="volume">
+
+                🔊 Volume
+
+                <input type="range"
+                min="0"
+                max="100"
+                value="70">
+
+            </div>
+
+        </div>
+
+
+        <!-- PLAYLIST -->
+
+        <div class="playlist glass">
+
+            <h2>♫ Your Playlist</h2>
+
+            <div class="song">
+
+                <div>
+                    <p>Midnight Dreams</p>
+                    <small>Alex Morgan</small>
+                </div>
+
+                <span>3:50</span>
+
+            </div>
+
+
+            <div class="song">
+
+                <div>
+                    <p>Ocean Waves</p>
+                    <small>Sarah Wilson</small>
+                </div>
+
+                <span>4:12</span>
+
+            </div>
+
+
+            <div class="song">
+
+                <div>
+                    <p>Lost in Space</p>
+                    <small>James Parker</small>
+                </div>
+
+                <span>3:25</span>
+
+            </div>
+
+
+            <div class="song">
+
+                <div>
+                    <p>Blue Horizon</p>
+                    <small>David Smith</small>
+                </div>
+
+                <span>4:05</span>
+
+            </div>
+
+
+            <div class="song">
+
+                <div>
+                    <p>Silent Night</p>
+                    <small>Emma Rose</small>
+                </div>
+
+                <span>3:40</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CUSTOMER SUPPORT -->
+
+    <div class="support glass" id="support">
+
+        <h2>Contact Support</h2>
+
+        <p>
+            Have a question or facing an issue?
+            Send us a message. We are here to help!
+        </p>
+
+        <form action="mailto:support@skymusic.com"
+        method="post"
+        enctype="text/plain">
+
+            <input type="email"
+            name="email"
+            placeholder="Enter your email address"
+            required>
+
+            <input type="text"
+            name="subject"
+            placeholder="Enter subject"
+            required>
+
+            <textarea name="message"
+            placeholder="Write your message..."
+            required></textarea>
+
+            <button type="submit">
+                Send Message →
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Sky Music Player | Designed with HTML & CSS</p>
+
+        <p style="margin-top:10px;">
+            Customer Support: support@skymusic.com
+        </p>
+
+    </footer>
+
+</body>
+</html>
